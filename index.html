@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <link rel="stylesheet" href="style.css">
+    
+    <title>Document</title>
+</head>
+<body>
+  <header>
+    <h1>selecciona la respuesta corrrecta </h1>
+    <p> php </p>
+  </header>
+  <div class="container">
+    <section id="p0">
+        <h3> ¿Qué significa PHP? </h3>
+        <label>
+            <input type="radio" name="p0" onclick="respuesta(1,this)" value="1"> a Personal Home Page
+        </label>
+            <label>
+            <input type="radio" name="p0" onclick="respuesta(1,this)" value="2"> b PHP: Hypertext Preprocessor
+            </label>
+            <label>
+            <input type="radio" name="p0" onclick="respuesta(1,this)" value="3"> c Private Hosting Protoco
+            </label>
+            <label>
+            <input type="radio" name="p0" onclick="respuesta(1,this)" value="4"> d Program Hypertext Parser
+            </label>
+            <button onclick="corregir()"> corregir </button>
+            <h2>respuesta acertada: <span id="respuesta"> </span> </h2>
+             </section>
+          
+           </div>
+           <script src="js.js"></script>
+   
+   
+  </div>
+    
+</body>
+
+</html>
